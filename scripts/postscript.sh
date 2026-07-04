@@ -2,7 +2,7 @@
 
 set -e
 
-APP_DIR=/home/ec2-user/fastapi-app
+APP_DIR=/home/ec2-user/deploy
 
 echo "Starting post deployment..."
 
