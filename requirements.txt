@@ -4,7 +4,7 @@ anyio
 click
 colorama==0.4.6
 dotenv==0.9.9
-fastapi==0.138.0
+fastapi
 greenlet==3.5.2
 h11==0.16.0
 idna==3.18
